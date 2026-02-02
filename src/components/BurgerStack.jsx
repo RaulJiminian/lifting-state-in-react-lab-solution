@@ -1,0 +1,14 @@
+const BurgerStack = ({ stack, removeFromBurger }) => {
+  return (
+    <ul>
+      {stack.map((ingredient) => (
+        <li style={{ backgroundColor: ingredient.color }}>
+          {ingredient.name}
+          <button onClick={() => removeFromBurger(ingredient)}>-</button>
+        </li>
+      ))}
+    </ul>
+  );
+};
+
+export default BurgerStack;
